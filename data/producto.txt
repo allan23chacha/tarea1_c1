@@ -1,0 +1,3 @@
+P001,Mouse Logitech MX,48,10.00,25.00
+P002,Teclado Mecanico,20,20.00,45.00
+P003,Auriculares Sony,15,12.00,30.00

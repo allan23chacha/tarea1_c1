@@ -1,0 +1,38 @@
+1. Estructura Usuario
+Esta estructura guarda los datos del usuario que ingresa al sistema. El orden es:
+- usuario (nombre de login)
+- clave
+- nombre real
+
+Se usa este orden porque primero se necesita validar usuario y clave, y recién después se muestra
+el nombre. Además, es el mismo orden en el que vienen los datos en el archivo vendedores.txt.
+
+2. Estructura Producto
+El producto tiene:
+- código
+- nombre
+- cantidad disponible
+- costo
+- precio de venta
+
+El orden coincide con el archivo producto.txt. Se coloca la cantidad junto al nombre para que sea
+fácil de verificar el stock cuando se registra una venta. Luego van costo y precio, que se usan
+para calcular totales.
+
+3. Estructura Venta
+La venta incluye:
+- número de factura
+- código del producto
+- nombre del producto
+- cantidad vendida
+- costo
+- precio
+- fecha
+
+Aquí el orden sigue el archivo ventas.txt. El número de factura va primero porque identifica la
+venta. Después van los datos del producto y cantidades, y al final la fecha. Esto permite generar
+la factura ordenadamente.
+
+En resumen, las estructuras mantienen el mismo orden que los archivos de datos, porque así es más
+fácil leer y escribir la información sin tener que cambiar el formato. También hace que el código
+sea más claro y ordenado.

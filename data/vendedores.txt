@@ -1,0 +1,2 @@
+admin,1234,Administrador
+vendedor1,pass1,Carlos Perez
